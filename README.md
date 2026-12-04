@@ -23,12 +23,15 @@ tuning. Use operations whenever a running service needs inspection or recovery.
 Each skill links to the relevant official docs. Match the documentation and
 configuration to the deployed Gorse release; development-branch docs can differ.
 
-## Usage
+## Installation
 
-Each directory under `skills/` is independently usable and contains a `SKILL.md`
-with `name` and `description` frontmatter. Copy the selected **whole directory**,
-including any references, into the skill directory supported by your agent.
-No skill requires installing the entire collection.
+Install skills with [`npx skills`](https://github.com/vercel-labs/skills):
+
+```sh
+npx skills add gorse-io/skills
+```
+
+## Usage
 
 For user tasks, identify the running version, target environment, permissions, and
 existing data before making changes. Begin with read-only inspection. Obtain
